@@ -1,0 +1,7 @@
+{
+ "default": "winter-park",
+ "resorts": [
+  {"id": "winter-park", "name": "Winter Park", "state": "CO", "status": "detailed (LiDAR trees, measured buildings)"},
+  {"id": "breckenridge", "name": "Breckenridge", "state": "CO", "status": "pilot (LiDAR trees; buildings not yet modelled)"}
+ ]
+}

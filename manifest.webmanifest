@@ -1,5 +1,5 @@
 {
- "name": "Virtual Alpine — Winter Park",
+ "name": "Virtual Alpine",
  "short_name": "Virtual Alpine",
  "id": "./",
  "start_url": "./",
@@ -8,7 +8,7 @@
  "orientation": "landscape",
  "background_color": "#0c1626",
  "theme_color": "#0c1626",
- "description": "Ski and ride a geographically accurate digital twin of Winter Park, Colorado.",
+ "description": "Ski and ride geographically accurate digital twins of real ski resorts (Winter Park, Breckenridge).",
  "icons": [
   {
    "src": "icons/icon-192.png",

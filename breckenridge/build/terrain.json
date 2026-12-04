@@ -1,0 +1,20 @@
+{
+ "w": 2800,
+ "h": 2900,
+ "cell": 2.0,
+ "quant": 0.01,
+ "base": 3660.0,
+ "checksum": -270582629344,
+ "extent_utm": {
+  "xmin": 404400.0,
+  "ymax": 4373000.0,
+  "xmax": 410000.0,
+  "ymin": 4367200.0
+ },
+ "crs": "EPSG:26913",
+ "vertical_datum": "NAVD88",
+ "source": "USGS 3DEP 1 m DEM CO_Central_Western_2016 (public domain); block-averaged from 1 m to 2 m",
+ "min": 2871.1680297851562,
+ "max": 4025.1082153320312,
+ "sha256_blob": "429102fb2d89c581c1ad008cb8bbcefcc5aebaaaf0f6873653f629281c5d0b49"
+}
