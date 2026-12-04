@@ -1,0 +1,20 @@
+{
+ "w": 2674,
+ "h": 2674,
+ "cell": 1.0,
+ "quant": 0.01,
+ "base": 2746.0,
+ "checksum": 178013008769,
+ "extent_utm": {
+  "xmin": 432607.999990633,
+  "ymax": 4416116.000024263,
+  "xmax": 435281.999990633,
+  "ymin": 4413442.000024263
+ },
+ "crs": "EPSG:26913",
+ "vertical_datum": "NAVD88",
+ "source": "USGS 3DEP 1 m DEM CO_DRCOG_2020_B20 x43y442 (2020 lidar)",
+ "min": 2746.908203125,
+ "max": 3295.68310546875,
+ "sha256_blob": "f711a0c610a772ab162e16f08b34b6ea0a8fa80fe6c58e686819ff4626603311"
+}

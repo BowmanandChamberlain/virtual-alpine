@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="theme-color" content="#0c1626" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Virtual Alpine" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="icons/icon-180.png" />
+<link rel="icon" href="icons/icon-192.png" />
+<title>Virtual Alpine — Winter Park v0.7-dev</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #bcd1ea; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #gl { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  #status { position: fixed; inset: 0; display: grid; place-items: center; color: #123; font-size: 18px; }
+  #hud { position: fixed; inset: 0; pointer-events: none; color: #fff; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+  .hud-tl { position: absolute; left: 16px; top: 14px; background: rgba(10,20,35,.42); padding: 10px 14px; border-radius: 10px; min-width: 210px; }
+  .hud-tl .big { font-size: 44px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+  .hud-tl .big small { font-size: 16px; font-weight: 500; }
+  .hud-tl .sub { opacity: .85; margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .hud-tl .row { font-size: 13px; margin-top: 3px; font-variant-numeric: tabular-nums; }
+  .hud-tc { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); text-align: center; }
+  #trail { font-size: 20px; font-weight: 600; background: rgba(10,20,35,.42); padding: 6px 14px; border-radius: 8px; display: inline-flex; gap: 8px; align-items: center; }
+  #timer { margin-top: 6px; font-size: 16px; font-variant-numeric: tabular-nums; }
+  .hud-msg { position: absolute; bottom: 70px; left: 50%; transform: translateX(-50%); font-size: 18px; font-weight: 600; text-align: center; max-width: 80%; }
+  .hud-tr { position: absolute; right: 14px; top: 14px; text-align: right; }
+  #map { border-radius: 10px; border: 2px solid rgba(255,255,255,.7); width: 220px; height: 220px; }
+  #fps { font-size: 12px; opacity: .85; margin-top: 4px; }
+  .hud-bl { position: absolute; left: 16px; bottom: 14px; font-size: 12.5px; background: rgba(10,20,35,.42); padding: 8px 12px; border-radius: 8px; max-width: 70%; line-height: 1.6; }
+  .hud-br { position: absolute; right: 12px; bottom: 10px; font-size: 11px; opacity: .85; }
+  .d { display: inline-block; width: 14px; height: 14px; }
+  .d-green { background: #1b9a3c; border-radius: 50%; }
+  .d-blue { background: #1f5fd6; }
+  .d-black { background: #111; transform: rotate(45deg) scale(.8); }
+  #qmenu { position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); display: none; background: rgba(10,20,35,.85); color: #fff; padding: 16px 18px; border-radius: 12px; font-size: 15px; z-index: 5; }
+  #qmenu.open { display: block; }
+  #qmenu button { margin: 0 4px; padding: 10px 14px; border-radius: 8px; border: 1px solid #fff6; background: #ffffff14; color: #fff; font: inherit; text-transform: capitalize; cursor: pointer; min-height: 44px; }
+  #qmenu button.on { background: #1f5fd6; border-color: #1f5fd6; }
+  #qmenu small { display: block; margin-top: 10px; opacity: .75; }
+</style>
+  <script type="module" crossorigin src="./assets/index-DgM4qKN1.js"></script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="hud"></div>
+<div id="status">Loading Winter Park terrain…</div>
+<div id="qmenu"></div>
+<!--EMBED-->
+<script>if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol) && !window.Capacitor) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>
