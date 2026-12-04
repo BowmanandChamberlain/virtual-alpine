@@ -1,0 +1,20 @@
+{
+ "w": 2500,
+ "h": 5200,
+ "cell": 1.0,
+ "quant": 0.01,
+ "base": 2442.0,
+ "checksum": 656727544003,
+ "extent_utm": {
+  "xmin": 341600.0,
+  "ymax": 4339300.0,
+  "xmax": 344100.0,
+  "ymin": 4334100.0
+ },
+ "crs": "EPSG:26913",
+ "vertical_datum": "NAVD88",
+ "source": "USGS 3DEP 1 m DEM CO_CONMGaps_D24 (public domain)",
+ "min": 2408.825439453125,
+ "max": 3467.4248046875,
+ "sha256_blob": "09ae65f78c5a1888d30b8d0544d074c7298fb0abc652cad08c79716e67ab13bd"
+}

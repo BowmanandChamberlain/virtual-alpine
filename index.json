@@ -24,6 +24,12 @@
    "name": "Vail",
    "state": "CO",
    "status": "pilot (LiDAR trees from a thinned crop; 3 m terrain; buildings not yet modelled)"
+  },
+  {
+   "id": "aspen-mountain",
+   "name": "Aspen Mountain (Ajax)",
+   "state": "CO",
+   "status": "pilot (1 m terrain, 2024 full-density LiDAR trees; buildings not yet modelled)"
   }
  ]
 }
