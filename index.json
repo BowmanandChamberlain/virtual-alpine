@@ -18,6 +18,12 @@
    "name": "Copper Mountain",
    "state": "CO",
    "status": "pilot (LiDAR trees; buildings not yet modelled)"
+  },
+  {
+   "id": "vail",
+   "name": "Vail",
+   "state": "CO",
+   "status": "pilot (LiDAR trees from a thinned crop; 3 m terrain; buildings not yet modelled)"
   }
  ]
 }
