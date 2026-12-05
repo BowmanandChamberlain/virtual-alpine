@@ -1,0 +1,17 @@
+{
+ "w": 960,
+ "h": 560,
+ "quant": 1.0,
+ "base": 1489.0,
+ "checksum": 705476128,
+ "cell": 0,
+ "bbox_lonlat": [
+  -107.45,
+  38.95,
+  -105.05,
+  40.35000000000001
+ ],
+ "min": 1489.5550537109375,
+ "max": 4321.52880859375,
+ "source": "USGS 3DEP 3DEPElevation ImageServer exportImage, EPSG:4326, bilinear, 0.0025 deg (public domain)"
+}
