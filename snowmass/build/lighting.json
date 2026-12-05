@@ -1,0 +1,18 @@
+{
+ "file": "lighting.jpg",
+ "size": 2200,
+ "w": 2200,
+ "h": 2133,
+ "cell_m": 3,
+ "sun_azimuth_deg": 200.0,
+ "sun_elevation_deg": 28.0,
+ "channels": {
+  "r": "sky visibility (svf, slope-relative, 16 dirs to 120 m, LiDAR 2020 surface)",
+  "g": "sun visibility (ray-march to 900 m, penumbra 1.5 deg)"
+ },
+ "shadowed_fraction": 0.15410795720922305,
+ "svf_p05_p50": [
+  0.2684033215045929,
+  0.9831134080886841
+ ]
+}

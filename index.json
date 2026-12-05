@@ -48,6 +48,12 @@
    "name": "Beaver Creek",
    "state": "CO",
    "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
+  },
+  {
+   "id": "snowmass",
+   "name": "Snowmass",
+   "state": "CO",
+   "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
   }
  ]
 }
