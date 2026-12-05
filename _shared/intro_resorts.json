@@ -47,6 +47,12 @@
    "name": "Beaver Creek",
    "lon": -106.5304,
    "lat": 39.6002
+  },
+  {
+   "id": "snowmass",
+   "name": "Snowmass",
+   "lon": -106.9498,
+   "lat": 39.1866
   }
  ],
  "position": "centre of each resort's detailed area",
