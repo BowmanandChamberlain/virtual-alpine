@@ -1,0 +1,24 @@
+{
+ "w": 1620,
+ "h": 960,
+ "quant": 1.0,
+ "base": 899.0,
+ "checksum": 1699392613,
+ "cell": 0,
+ "bbox_lonlat": [
+  -109.6,
+  36.6,
+  -101.5,
+  41.4
+ ],
+ "colorado": [
+  -109.05,
+  37.0,
+  -102.04,
+  41.0
+ ],
+ "min": 899.6026000976562,
+ "max": 4253.60009765625,
+ "filled_cells": 0,
+ "source": "USGS 3DEP 3DEPElevation ImageServer exportImage, EPSG:4326, bilinear, ~0.005 deg (public domain)"
+}

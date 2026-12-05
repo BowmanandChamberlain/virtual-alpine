@@ -1,0 +1,61 @@
+{
+ "stars": [
+  {
+   "id": "winter-park",
+   "name": "Winter Park",
+   "lon": -105.79,
+   "lat": 39.868
+  },
+  {
+   "id": "breckenridge",
+   "name": "Breckenridge",
+   "lon": -106.08,
+   "lat": 39.47
+  },
+  {
+   "id": "copper",
+   "name": "Copper Mountain",
+   "lon": -106.16,
+   "lat": 39.48
+  },
+  {
+   "id": "vail",
+   "name": "Vail",
+   "lon": -106.37,
+   "lat": 39.62
+  },
+  {
+   "id": "aspen-mountain",
+   "name": "Aspen Mountain (Ajax)",
+   "lon": -106.82,
+   "lat": 39.17
+  },
+  {
+   "id": "keystone",
+   "name": "Keystone",
+   "lon": -105.94,
+   "lat": 39.57
+  },
+  {
+   "id": "arapahoe-basin",
+   "name": "Arapahoe Basin",
+   "lon": -105.8739,
+   "lat": 39.6277
+  },
+  {
+   "id": "beaver-creek",
+   "name": "Beaver Creek",
+   "lon": -106.5304,
+   "lat": 39.6002
+  }
+ ],
+ "position": "centre of each resort's detailed area",
+ "sources": {
+  "natural_earth_sha256": {
+   "ne_50m_land": "e874b27a51d146452be360cafb3cc50c86001074a67d534113e6534682f9826b",
+   "ne_50m_lakes": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52",
+   "ne_50m_admin_0_boundary_lines_land": "2faac4f6b34386f3d21b6e018cf151f241f00e5c936d44dd17d7d9bfb147fa48",
+   "ne_50m_admin_1_states_provinces_lines": "72cca93c850d412628a5da4bc5ebfe21ba4d376eb34611bde6b623ee73f0fdcf"
+  }
+ }
+}
