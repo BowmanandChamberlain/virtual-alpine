@@ -53,6 +53,12 @@
    "name": "Snowmass",
    "lon": -106.9498,
    "lat": 39.1866
+  },
+  {
+   "id": "eldora",
+   "name": "Eldora",
+   "lon": -105.5864,
+   "lat": 39.9331
   }
  ],
  "position": "centre of each resort's detailed area",

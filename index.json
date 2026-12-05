@@ -54,6 +54,12 @@
    "name": "Snowmass",
    "state": "CO",
    "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
+  },
+  {
+   "id": "eldora",
+   "name": "Eldora",
+   "state": "CO",
+   "status": "pilot (1 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
   }
  ]
 }

@@ -1,0 +1,20 @@
+{
+ "w": 4500,
+ "h": 4200,
+ "cell": 1.0,
+ "quant": 0.01,
+ "base": 2989.0,
+ "checksum": -138895015634,
+ "extent_utm": {
+  "xmin": 447650.0,
+  "ymax": 4422600.0,
+  "xmax": 452150.0,
+  "ymin": 4418400.0
+ },
+ "crs": "EPSG:26913",
+ "vertical_datum": "NAVD88",
+ "source": "USGS 3DEP 1 m DEM CO_DRCOG_2020_B20 (public domain)",
+ "min": 2626.595947265625,
+ "max": 3263.121826171875,
+ "sha256_blob": "f78b0dc6ae8514af43617df6b20fd90d03c44325627ef54c5e1ea11f072194ca"
+}
