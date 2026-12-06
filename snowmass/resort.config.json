@@ -96,7 +96,7 @@
    "Buildings: OpenStreetMap footprints (OSM API 2026-12-05, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
    "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
    "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
-   "LiDAR is the 2020 USGS survey (about 1.4 points per m\u00b2, sparser than the 2016 Summit County survey); the DEM is mostly the 2024 gap-fill survey, so a few trees or buildings may differ from 2020 to 2024."
+   "LiDAR is the 2024 USGS gap-fill survey (49 full-density tiles inside the ski-area boundary + 100 m), merged with the 2020 survey where that covers (~13 %); outside the streamed tiles the margin has no LiDAR trees. DEM is mostly the same 2024 survey."
   ]
  },
  "sources": [
@@ -129,8 +129,8 @@
   "margin_m": 30,
   "cap_mb": 8500,
   "resource": "CO_SanLuisJuanMiguel_2_2020",
-  "source_name": "USGS 3DEP LiDAR CO_SanLuisJuanMiguel_2020 (collected 2020)",
-  "canopy_name": "LiDAR 2020 canopy height >= 2 m",
+  "source_name": "USGS 3DEP LiDAR CO_CONMGaps_D24 (2024 gap-fill survey, 49 full-density LPC tiles) + CO_SanLuisJuanMiguel_2020 where it overlaps",
+  "canopy_name": "LiDAR 2024 (+2020 overlap) canopy height >= 2 m",
   "lpc_dir": "data/raw/large/lidar/lpc/CO_CONMGaps_D24_snowmass",
   "cap_note": "Jerry approved streaming the 2024 survey (49 full-density 1 km LPC tiles inside the ski-area boundary, 8.4 GB) on 2026-12-05: each tile is processed and deleted (scripts/stream_lpc.py); tiles.json + lpc_counts.json keep URL, size, point count and SHA-256."
  },

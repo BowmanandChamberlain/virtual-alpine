@@ -10,9 +10,9 @@
   "r": "sky visibility (svf, slope-relative, 16 dirs to 120 m, LiDAR 2020 surface)",
   "g": "sun visibility (ray-march to 900 m, penumbra 1.5 deg)"
  },
- "shadowed_fraction": 0.15410795720922305,
+ "shadowed_fraction": 0.7165347568512126,
  "svf_p05_p50": [
-  0.2684033215045929,
-  0.9831134080886841
+  0.05446185916662216,
+  0.36936649680137634
  ]
 }

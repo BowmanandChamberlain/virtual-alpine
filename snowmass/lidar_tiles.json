@@ -1,0 +1,448 @@
+{
+ "tiles": [
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2836.laz",
+   "size": 17850046
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2837.laz",
+   "size": 41510509
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2838.laz",
+   "size": 72128634
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2839.laz",
+   "size": 107112510
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2840.laz",
+   "size": 209226396
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2841.laz",
+   "size": 188492141
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2842.laz",
+   "size": 195251643
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2936.laz",
+   "size": 87441010
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2937.laz",
+   "size": 173270647
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2938.laz",
+   "size": 178777860
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2939.laz",
+   "size": 228910069
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2940.laz",
+   "size": 209278316
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2941.laz",
+   "size": 220758084
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD2942.laz",
+   "size": 205883790
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3036.laz",
+   "size": 66134347
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3037.laz",
+   "size": 151007120
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3038.laz",
+   "size": 170050950
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3039.laz",
+   "size": 190862577
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3040.laz",
+   "size": 184272943
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3041.laz",
+   "size": 211638393
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3042.laz",
+   "size": 211797672
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3136.laz",
+   "size": 64534632
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3137.laz",
+   "size": 154629787
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3138.laz",
+   "size": 199968912
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3139.laz",
+   "size": 209993138
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3140.laz",
+   "size": 228544916
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3141.laz",
+   "size": 168989764
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3142.laz",
+   "size": 197717284
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3236.laz",
+   "size": 72886964
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3237.laz",
+   "size": 184088689
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3238.laz",
+   "size": 218579124
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3239.laz",
+   "size": 221362837
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3240.laz",
+   "size": 219123685
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3241.laz",
+   "size": 207313688
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3242.laz",
+   "size": 179927664
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3336.laz",
+   "size": 52363172
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3337.laz",
+   "size": 159763789
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3338.laz",
+   "size": 211663715
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3339.laz",
+   "size": 241412411
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3340.laz",
+   "size": 219425429
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3341.laz",
+   "size": 211276838
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3342.laz",
+   "size": 141572676
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3436.laz",
+   "size": 49449712
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3437.laz",
+   "size": 193326424
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3438.laz",
+   "size": 239795819
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3439.laz",
+   "size": 245729425
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3440.laz",
+   "size": 230759104
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3441.laz",
+   "size": 222230769
+  },
+  {
+   "url": "https://rockyweb.usgs.gov/vdelivery/Datasets/Staged/Elevation/LPC/Projects/CO_CONMGaps_D24/CO_CONMGaps_2_D24/LAZ/USGS_LPC_CO_CONMGaps_D24_13SCD3442.laz",
+   "size": 155335422
+  }
+ ],
+ "counts": {
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2836.laz": {
+   "points": 2661001,
+   "sha256": "10afa188f92951d7f4babc04f4e67d3c221f787b654ba7c10f0375d4cf71e96d",
+   "bytes": 17850046
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2837.laz": {
+   "points": 6311070,
+   "sha256": "ab9c791a72c3022cdbe428f83211d0b1f3de7b0b7c0f601ba2c21a9ba3cc5b8a",
+   "bytes": 41510509
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2838.laz": {
+   "points": 10233580,
+   "sha256": "bea8ea9213a047c114d6b7d24377d921244dfe18cf0a84dab7df0d018e7a6d3a",
+   "bytes": 72128634
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2839.laz": {
+   "points": 14544551,
+   "sha256": "22b8ff717140e700894fc33b7e20cb3ddf1b06e0b56f5c5e65c56233a7bd11ab",
+   "bytes": 107112510
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2840.laz": {
+   "points": 28574074,
+   "sha256": "6cd2a01acb37ce6ee33867374c7b62168a3130846419105f1e2aabad8603223b",
+   "bytes": 209226396
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2841.laz": {
+   "points": 27017364,
+   "sha256": "d4fa5f6b9ca3533732b2c752b3625b61e12f5d4da4e87339598215cfdfd67907",
+   "bytes": 188492141
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2842.laz": {
+   "points": 27813705,
+   "sha256": "e1026fd9ffa86ff72855d8381c24c85fc22aa9dcb21241f5cfb2559e4b7d7131",
+   "bytes": 195251643
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2936.laz": {
+   "points": 14203863,
+   "sha256": "7640e19514b56f772b380c407a1be96b1a2d269e374ed298944286c8564b2f69",
+   "bytes": 87441010
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2937.laz": {
+   "points": 26427453,
+   "sha256": "74ba7b25f2676429a0a842e0db6a9aefd2b233336a125b2c6ca91fdb5e1a9ca0",
+   "bytes": 173270647
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2938.laz": {
+   "points": 26824261,
+   "sha256": "d089e0bea3233af45c18e6082d0e0e374b6a742840b39c518680226f0bd9bc57",
+   "bytes": 178777860
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2939.laz": {
+   "points": 32179276,
+   "sha256": "97ac77145e61de6bc6eb59ebfa5a877c9e7b578da20196c0e2e0a59185477ba5",
+   "bytes": 228910069
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2940.laz": {
+   "points": 29414115,
+   "sha256": "ae772ab7d8119c7dc30d1667e490b6ae6008a72ba532299e24164cd2fbf2ae28",
+   "bytes": 209278316
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2941.laz": {
+   "points": 30794985,
+   "sha256": "36fc22fc94fb4b00df82bb564e839132f4c709acc5a42c4901830bd9bad8421b",
+   "bytes": 220758084
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD2942.laz": {
+   "points": 28827502,
+   "sha256": "4b1e4d226066f6a501daa16ac18ed21149e6720888adad9e334346f13e70d603",
+   "bytes": 205883790
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3036.laz": {
+   "points": 11510247,
+   "sha256": "51a7c8fd15c4a9656fb29cd973c89464c65ea4c3124cd339cd36454c23569402",
+   "bytes": 66134347
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3037.laz": {
+   "points": 23704419,
+   "sha256": "f15b38c5ded6f589daa7b622791db196fb70123231811c9d2f26eac7c25a6c58",
+   "bytes": 151007120
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3038.laz": {
+   "points": 25894740,
+   "sha256": "53d06ffa8235c1fa8c73e7cfe704cda53a3e416be619bafe36102285970557e0",
+   "bytes": 170050950
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3039.laz": {
+   "points": 27845559,
+   "sha256": "113a9486bd8545e9ddd9e562e764e7debbbf771c9ba716e5cef235392a598b3b",
+   "bytes": 190862577
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3040.laz": {
+   "points": 27115520,
+   "sha256": "9e92ffa519e77a0dd21a3239ff5a9f6696c34a85c980bb760199bfff0bd5d145",
+   "bytes": 184272943
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3041.laz": {
+   "points": 29922656,
+   "sha256": "bb5c1e4ba089d6491c4d0fc4b875ae1423793bf1522ae585c558eaa6778e29b3",
+   "bytes": 211638393
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3042.laz": {
+   "points": 29697923,
+   "sha256": "080979072ed072f8f5ccb46f5fcd8e22448884e54bca0d5d31e55a114947dfc0",
+   "bytes": 211797672
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3136.laz": {
+   "points": 10485800,
+   "sha256": "4d3bef3cf7f5468b23b4597b0566371dfabe7d469b246b4e762a95f6ab781e81",
+   "bytes": 64534632
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3137.laz": {
+   "points": 24017457,
+   "sha256": "cf56c8033edaa3ae9e9f4879e2b5e4f6b8ef7c1bb2aced293f8aa456b7e88c6c",
+   "bytes": 154629787
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3138.laz": {
+   "points": 28914998,
+   "sha256": "795c0b5af049690edb24d7a86faec8040fd6324bef617be10d177da2afb47e8e",
+   "bytes": 199968912
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3139.laz": {
+   "points": 29502258,
+   "sha256": "dbdb8e0e2ff947f202f8c9285ec0730d2a1066454e9c8a2254ada888f187ea86",
+   "bytes": 209993138
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3140.laz": {
+   "points": 31540556,
+   "sha256": "d2ebc4801414b8a0e647b208ae8256b7558e2c4232454c40ba8fd1ea3f530596",
+   "bytes": 228544916
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3141.laz": {
+   "points": 24030538,
+   "sha256": "092d28496de3eaa8857be013be9fe857ab62075b808139dabf9ccc3b89ab4201",
+   "bytes": 168989764
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3142.laz": {
+   "points": 27986499,
+   "sha256": "c52712688a96ff16e8693a47fd05b9ff09a0ab8c106333da22014db878d88f26",
+   "bytes": 197717284
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3236.laz": {
+   "points": 10469137,
+   "sha256": "b9910acafcf7c84d7b15ff60e423a5dbcf027793b6579248fb5046d626fe125b",
+   "bytes": 72886964
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3237.laz": {
+   "points": 27128542,
+   "sha256": "589baa2fa3a3df5eac07399b6c5193cb2897cd3c37804ef0318d7fd3a9c087b5",
+   "bytes": 184088689
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3238.laz": {
+   "points": 30831271,
+   "sha256": "0e4e0addd121f455c84af3c33f26e267be7092171822e2c336e9996eacfde589",
+   "bytes": 218579124
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3239.laz": {
+   "points": 31242162,
+   "sha256": "cb76da143ed17b53a20e5eb72ef96b46033f87b1bbd1412af9b5e5236e4d8dd2",
+   "bytes": 221362837
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3240.laz": {
+   "points": 31153991,
+   "sha256": "a8e093626f4db4177236dd3417937d73babfac4439b757abf9716d7fd5474531",
+   "bytes": 219123685
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3241.laz": {
+   "points": 28546329,
+   "sha256": "4c33635735c4fcaf6f14feaf602c669999f80d22043248249142b0c735b6da5e",
+   "bytes": 207313688
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3242.laz": {
+   "points": 25097038,
+   "sha256": "7536d6d2313932f4eec4ec99387df934ee9d53419d05e5148ffcc4c459265540",
+   "bytes": 179927664
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3336.laz": {
+   "points": 7829071,
+   "sha256": "f5d8c4d82a27788702dc757fe1776bd5d544626096194c11962acc3424066a97",
+   "bytes": 52363172
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3337.laz": {
+   "points": 24700835,
+   "sha256": "8838d30af32a815ce95822c4d53b1f1b2d0de183edf34a852a7886ed463f1c0b",
+   "bytes": 159763789
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3338.laz": {
+   "points": 30027294,
+   "sha256": "0747d7184d4e861fa5d3c8283a3c6faf691048443d87d36fe5f227ab48967e7a",
+   "bytes": 211663715
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3339.laz": {
+   "points": 33183657,
+   "sha256": "51aad76eddb0cdede5294911eb85a2c881517e2b556c28264cbcea681710c308",
+   "bytes": 241412411
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3340.laz": {
+   "points": 30730101,
+   "sha256": "89e8e981f7fbd7707834bac00b19fbc2982a59b1342894acdac22d4700ddd8ea",
+   "bytes": 219425429
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3341.laz": {
+   "points": 29639604,
+   "sha256": "3ca90b1b4dd96e8f973b77ce153823a09fdd9d4f3a01c929994de0c4c0c3d195",
+   "bytes": 211276838
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3342.laz": {
+   "points": 21574970,
+   "sha256": "c699d3f97f6ffb40f03bea2e3d6467b4629d71733ca42ea2057940a4fa2fb00d",
+   "bytes": 141572676
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3436.laz": {
+   "points": 6978019,
+   "sha256": "7379fdc96eebc3c161a913e9d7890110520133fc23d117af25e452a45f568c42",
+   "bytes": 49449712
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3437.laz": {
+   "points": 27805009,
+   "sha256": "7c88744c106c8110939fe5dc9518f1ef1356ab885ed7bacd9ac286a528e5a07b",
+   "bytes": 193326424
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3438.laz": {
+   "points": 33243644,
+   "sha256": "ab319554fae8459d1fa4f6b66de05973c91fa9ec2e12e3f5afdb911b159a62b6",
+   "bytes": 239795819
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3439.laz": {
+   "points": 33755998,
+   "sha256": "d7cc87e22aa9640967d8ab807bea1e3974a399516de64609acc94327df70b808",
+   "bytes": 245729425
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3440.laz": {
+   "points": 31925609,
+   "sha256": "e9336128c0390468d3d1c9338419902c1443c7935881aebad38c19615c700174",
+   "bytes": 230759104
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3441.laz": {
+   "points": 30914149,
+   "sha256": "2f2c9d1ce17971181489c128605647aed1c00553ce00c0a8b70c518613d99d68",
+   "bytes": 222230769
+  },
+  "USGS_LPC_CO_CONMGaps_D24_13SCD3442.laz": {
+   "points": 22976585,
+   "sha256": "51fb4e1a70f37e603cf70bdf57b9ad676cecd0aae2b762cc21b2980e8f3d4e9e",
+   "bytes": 155335422
+  }
+ },
+ "note": "2024 LPC tiles streamed by scripts/stream_lpc.py: downloaded, verified (size, decode, SHA-256), processed, deleted."
+}
