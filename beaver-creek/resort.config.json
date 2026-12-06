@@ -1,0 +1,113 @@
+{
+ "id": "beaver-creek",
+ "name": "Beaver Creek Resort, Colorado (pilot: Beaver Creek Mountain, Bachelor Gulch, Arrowhead, Avon gondola)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/beaver-creek/dem_core.f32",
+  "width": 3200,
+  "height": 4100,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 365400.0,
+   "ymin": 4380400.0,
+   "xmax": 371800.0,
+   "ymax": 4388600.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_Central_Western_2016, tiles x36y439, x37y439; block-averaged to 2 m for the game core"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/beaver-creek/USGS_one_meter_x36y439_CO_Central_Western_2016.tif",
+    "sha256": "7c4e25c3d5d657e1731c856d40914da97816506acf3a86af0645fa4cb00b74f1",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x36y439_CO_Central_Western_2016.tif"
+   },
+   {
+    "file": "data/raw/large/dem/beaver-creek/USGS_one_meter_x37y439_CO_Central_Western_2016.tif",
+    "sha256": "1adaf16b3d73afd839b691b5818d8b723d3b9173a97929d620b8fc577438899f",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x37y439_CO_Central_Western_2016.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 365400.0,
+   "ymin": 4380400.0,
+   "xmax": 371800.0,
+   "ymax": 4388600.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_Central_Western_2016 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/beaver-creek/osm_vectors.json.gz.b64",
+  "origin_lon": -106.5304,
+  "origin_lat": 39.6002,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-05; OSM building footprints 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": 37378014,
+  "note": "Centennial Express from Beaver Creek Village so play starts at the main base; the automatic pick was Birds of Prey Express."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 6.4 x 8.2 km covering Beaver Creek Mountain, Bachelor Gulch, Arrowhead and the Riverfront gondola from Avon.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (Overpass export 2026-12-04, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (2016) and the 1 m DEM are the same USGS survey; the trees reflect 2016 conditions."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 353600.0,
+   "ymin": 4369500.0,
+   "xmax": 383600.0,
+   "ymax": 4399500.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2200,
+  "resource": "USGS_LPC_CO_Central_Western_2016_LAS_2018",
+  "source_name": "USGS 3DEP LiDAR CO_Central_Western_2016 (collected 2016)",
+  "canopy_name": "LiDAR 2016 canopy height >= 2 m",
+  "cap_note": "Cap raised to 2.2 GB for Beaver Creek, approved by Jerry 2026-12-05 (octree depth 12 estimated at 1.95 GB)."
+ },
+ "openskimap_id": "1185f0916cf0cbf03f6b75c9d1449b86afb1516d",
+ "lighting_cell_m": 3
+}

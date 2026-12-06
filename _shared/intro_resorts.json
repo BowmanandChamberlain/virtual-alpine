@@ -71,6 +71,12 @@
    "name": "Wolf Creek",
    "lon": -106.7835,
    "lat": 37.4542
+  },
+  {
+   "id": "telluride",
+   "name": "Telluride",
+   "lon": -107.8412,
+   "lat": 37.9178
   }
  ],
  "position": "centre of each resort's detailed area",

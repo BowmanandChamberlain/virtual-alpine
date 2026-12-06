@@ -1,0 +1,125 @@
+{
+ "id": "eldora",
+ "name": "Eldora, Colorado (pilot: Little Hawk, Corona, Indian Peaks, the Nordic Center)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/eldora/dem_core.f32",
+  "width": 4500,
+  "height": 4200,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 447650.0,
+   "ymin": 4418400.0,
+   "xmax": 452150.0,
+   "ymax": 4422600.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_DRCOG_2020_B20, tiles x44y442, x44y443, x45y442, x45y443; native 1 m game core"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/eldora/USGS_1M_13_x44y442_CO_DRCOG_2020_B20.tif",
+    "sha256": "9b40d5869dcc28dae7816f1577be300c00a2425e3e33c63378d4c2166122919c",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x44y442_CO_DRCOG_2020_B20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/eldora/USGS_1M_13_x44y443_CO_DRCOG_2020_B20.tif",
+    "sha256": "cd452e31cd3c5bfd962350b28b2f6b8e63671bc3289b1dcc94cbe04a935b4013",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x44y443_CO_DRCOG_2020_B20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/eldora/USGS_1M_13_x45y442_CO_DRCOG_2020_B20.tif",
+    "sha256": "bf2994027d3df29daf54e2abcb856bad1a2be1658da9d18112c62ef9b44c704f",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x45y442_CO_DRCOG_2020_B20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/eldora/USGS_1M_13_x45y443_CO_DRCOG_2020_B20.tif",
+    "sha256": "de343ed0ef401fe8f669a8ccfa1c5c19ce5c1717bdeebce878651fa5e82c646f",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x45y443_CO_DRCOG_2020_B20.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 447650.0,
+   "ymin": 4418400.0,
+   "xmax": 452150.0,
+   "ymax": 4422600.0
+  },
+  "core_cell_m": 1,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_DRCOG_2020_B20 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/eldora/osm_vectors.json.gz.b64",
+  "origin_lon": -105.5864,
+  "origin_lat": 39.9331,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-05; OSM building footprints (OSM API) 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": null
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is the native 1 m USGS DEM: 4.5 x 4.2 km covering the ski area and the Nordic Center trails.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (OSM API 2026-12-05, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (CO_DRCOG 2020) and the 1 m DEM are the same USGS survey; the trees reflect 2020 conditions."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 434900.0,
+   "ymin": 4405500.0,
+   "xmax": 464900.0,
+   "ymax": 4435500.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2000,
+  "resource": "CO_DRCOG_1_2020",
+  "source_name": "USGS 3DEP LiDAR CO_DRCOG_2020, lots 1 (thinned to octree depth 9, ~14 pts/m2) and 3 (full density), merged",
+  "canopy_name": "LiDAR 2020 canopy height >= 2 m",
+  "resources": [
+   "CO_DRCOG_3_2020",
+   "CO_DRCOG_1_2020"
+  ]
+ },
+ "openskimap_id": "a2909bf21b379e545b5be4f1dbe9b6c334e9e41c",
+ "lighting_cell_m": 2
+}

@@ -1,0 +1,107 @@
+{
+ "id": "aspen-mountain",
+ "name": "Aspen Mountain (Ajax), Colorado (pilot)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/aspen-mountain/dem_core.f32",
+  "width": 2500,
+  "height": 5200,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 341600.0,
+   "ymin": 4334100.0,
+   "xmax": 344100.0,
+   "ymax": 4339300.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_CONMGaps_D24, tile x34y434; native 1 m (no resampling)"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/aspen-mountain/USGS_1M_13_x34y434_CO_CONMGaps_D24.tif",
+    "sha256": "dbc8aa3262f8210d1137f9e7f54489fdb8bbe6c5f54cb84c708c7ea251e3aee6",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x34y434_CO_CONMGaps_D24.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 341600.0,
+   "ymin": 4334100.0,
+   "xmax": 344100.0,
+   "ymax": 4339300.0
+  },
+  "core_cell_m": 1,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_CONMGaps_D24 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/aspen-mountain/osm_vectors.json.gz.b64",
+  "origin_lon": -106.82,
+  "origin_lat": 39.17,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-04; no forest/building polygons"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": null
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is the native 1 m USGS DEM (as at Winter Park): Ajax's ski area is narrow (1.7 x 4.7 km).",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (Overpass export 2026-12-04, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (2024) and the 1 m DEM are the same USGS survey (CO_CONMGaps_D24)."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 327850.0,
+   "ymin": 4321700.0,
+   "xmax": 357850.0,
+   "ymax": 4351700.0
+  }
+ },
+ "lidar": {
+  "lpc_dir": "data/raw/large/lidar/lpc/CO_CONMGaps_D24",
+  "cap_mb": 3700,
+  "cap_note": "Cap raised to ~3.6 GB for Aspen Mountain, approved by Jerry 2026-12-04 (only full-density 1 km LPC tiles exist for the 2024 survey).",
+  "source_name": "USGS 3DEP LiDAR CO_CONMGaps_D24 (collected 2024)",
+  "canopy_name": "LiDAR 2024 canopy height >= 2 m",
+  "tiles": "17 USGS 1 km LPC tiles intersecting the ski-area boundary + 130 m (tiles.json)"
+ },
+ "openskimap_id": "2a2d5ad1138c3aac0abe644e073bee96589412d4",
+ "lighting_cell_m": 2
+}

@@ -1,0 +1,122 @@
+{
+ "id": "telluride",
+ "name": "Telluride, Colorado (pilot: Mountain Village, Telluride town gondola, Gold Hill, Revelation Bowl, Prospect Bowl)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/telluride/dem_core.f32",
+  "width": 3750,
+  "height": 4000,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 246500.0,
+   "ymin": 4196500.0,
+   "xmax": 254000.0,
+   "ymax": 4204500.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_SanLuisJuanMiguel_2020_D20, tiles x24y420, x24y421, x25y420, x25y421; block-averaged to 2 m"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/telluride/USGS_1M_13_x24y420_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "b82c72185dd8aae38d1b7674470c07a724bbdd5f36505308f1b8e731255dfada",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x24y420_CO_SanLuisJuanMiguel_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/telluride/USGS_1M_13_x24y421_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "e4e91e17d555b66c299de319ae32f8c73e9d079d1179a8ad954a89d465afdf79",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x24y421_CO_SanLuisJuanMiguel_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/telluride/USGS_1M_13_x25y420_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "0808adaac075a43823e4b0d917412fef8f829e7113ab4e3436800fd0f9b2ff95",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x25y420_CO_SanLuisJuanMiguel_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/telluride/USGS_1M_13_x25y421_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "89cc17ff021529ad546c8dbca7f5042ff58de941e2170e6325cdf56c24a79b7d",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x25y421_CO_SanLuisJuanMiguel_2020_D20.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 246500.0,
+   "ymin": 4196500.0,
+   "xmax": 254000.0,
+   "ymax": 4204500.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_SanLuisJuanMiguel_2020_D20 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/telluride/osm_vectors.json.gz.b64",
+  "origin_lon": -107.8412,
+  "origin_lat": 37.9178,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-06; OSM building footprints (OSM API) 2026-12-06"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": 97622900,
+  "note": "Village Express from the Mountain Village base so play starts at the base; the automatic pick was the Plunge Lift (upper mountain)."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 7.5 x 8 km covering Telluride town, Mountain Village and the whole ski area.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (OSM API 2026-12-06, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (CO_SanLuisJuanMiguel 2020) and the 1 m DEM are the same USGS survey; the trees reflect 2020 conditions."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 235250.0,
+   "ymin": 4185500.0,
+   "xmax": 265250.0,
+   "ymax": 4215500.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2000,
+  "resource": "CO_SanLuisJuanMiguel_4_2020",
+  "source_name": "USGS 3DEP LiDAR CO_SanLuisJuanMiguel_2020 (collected 2020)",
+  "canopy_name": "LiDAR 2020 canopy height >= 2 m"
+ },
+ "openskimap_id": "c036edc54d4fe7d4c6f93de5b9f3dcaff34a5a64",
+ "lighting_cell_m": 2
+}

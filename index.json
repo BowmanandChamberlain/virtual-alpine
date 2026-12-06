@@ -72,6 +72,12 @@
    "name": "Wolf Creek",
    "state": "CO",
    "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
+  },
+  {
+   "id": "telluride",
+   "name": "Telluride",
+   "state": "CO",
+   "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
   }
  ]
 }

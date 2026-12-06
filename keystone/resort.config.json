@@ -1,0 +1,121 @@
+{
+ "id": "keystone",
+ "name": "Keystone Resort, Colorado (pilot: Dercum Mountain, North Peak, The Outback)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/keystone/dem_core.f32",
+  "width": 2700,
+  "height": 3900,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 417200.0,
+   "ymin": 4376800.0,
+   "xmax": 422600.0,
+   "ymax": 4384600.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_Central_Western_2016, tiles x41y438, x41y439, x42y438, x42y439; block-averaged to 2 m for the game core"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/keystone/USGS_one_meter_x41y438_CO_Central_Western_2016.tif",
+    "sha256": "c287335996a3efb0b319c78ba93a5bf7e2ba5a79b1c837db5e649184af01f547",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x41y438_CO_Central_Western_2016.tif"
+   },
+   {
+    "file": "data/raw/large/dem/keystone/USGS_one_meter_x41y439_CO_Central_Western_2016.tif",
+    "sha256": "6ca4e97adbeb91ee65f93722d4edbc80924804a3d8ebf4ed2b89828900a567af",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x41y439_CO_Central_Western_2016.tif"
+   },
+   {
+    "file": "data/raw/large/dem/keystone/USGS_one_meter_x42y438_CO_Central_Western_2016.tif",
+    "sha256": "aae60d8401ef0331d8344766ed19a5950920e4d1e7b5a6520a108ed6459fd072",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x42y438_CO_Central_Western_2016.tif"
+   },
+   {
+    "file": "data/raw/large/dem/keystone/USGS_one_meter_x42y439_CO_Central_Western_2016.tif",
+    "sha256": "66fb5e3a1ebadc70cd25245464186135cd1d60dd9ee3d7d26b780478e3fb5ab7",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x42y439_CO_Central_Western_2016.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 417200.0,
+   "ymin": 4376800.0,
+   "xmax": 422600.0,
+   "ymax": 4384600.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_Central_Western_2016 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/keystone/osm_vectors.json.gz.b64",
+  "origin_lon": -105.94,
+  "origin_lat": 39.57,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-04; OSM building footprints via Overpass 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": null
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 5.4 x 7.8 km covering all three peaks.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (Overpass export 2026-12-04, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (2016) and the 1 m DEM are the same USGS survey; the trees reflect 2016 conditions."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 404900.0,
+   "ymin": 4365700.0,
+   "xmax": 434900.0,
+   "ymax": 4395700.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2000,
+  "resource": "USGS_LPC_CO_Central_Western_2016_LAS_2018",
+  "source_name": "USGS 3DEP LiDAR CO_Central_Western_2016 (collected 2016)",
+  "canopy_name": "LiDAR 2016 canopy height >= 2 m"
+ },
+ "openskimap_id": "7d855b81e131f7cb7bdbc7b55e47a18d3ccb5e67",
+ "lighting_cell_m": 2
+}

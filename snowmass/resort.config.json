@@ -1,0 +1,139 @@
+{
+ "id": "snowmass",
+ "name": "Snowmass, Colorado (pilot: Two Creeks, Elk Camp, Big Burn, Sam's Knob, High Alpine, Cirque)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/snowmass/dem_core.f32",
+  "width": 3300,
+  "height": 3200,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 328300.0,
+   "ymin": 4336100.0,
+   "xmax": 334900.0,
+   "ymax": 4342500.0
+  },
+  "source": "USGS 3DEP 1 m DEM: CO_CONMGaps_D24 (2024) with gaps filled from CO_SanLuisJuanMiguel_2020 (median difference 0.04 m where both exist); block-averaged to 2 m"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x32y434_CO_CONMGaps_D24.tif",
+    "sha256": "3cc28c8fed7bf0987b9f1fb1b4ca46460b6a7457b62fb4d3b9425a4507f67505",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x32y434_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x32y435_CO_CONMGaps_D24.tif",
+    "sha256": "30cf8aafd838e1b028de27210cb5df5776f7fae152afa0686b2ef00431037b6f",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x32y435_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x33y434_CO_CONMGaps_D24.tif",
+    "sha256": "64c5b1cdbc994cff7cc5050583589fc549b0b8d7ed0b705e51a90bf674fffa1d",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x33y434_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x33y435_CO_CONMGaps_D24.tif",
+    "sha256": "fc2a57978b751039ca74783c4ec3e9e517b61d37ea645e7e487ba296607c0216",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x33y435_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x32y434_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "13b1031ca8f7d3c0a2f75e3231e672d224cdcdecf93e9e87af39c88fdbc2e5ea",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x32y434_CO_SanLuisJuanMiguel_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x32y435_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "6ac850029a899b13d4dfa71c042d6f0fd41e8c97271c0bd404778b5898b7fbaf",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x32y435_CO_SanLuisJuanMiguel_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/snowmass/USGS_1M_13_x33y434_CO_SanLuisJuanMiguel_2020_D20.tif",
+    "sha256": "4256f4cd0b2a1f98b481761d0c390228ba62553f1918265862a7ccc777f7c48e",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_SanLuisJuanMiguel_2020_D20/TIFF/USGS_1M_13_x33y434_CO_SanLuisJuanMiguel_2020_D20.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 328300.0,
+   "ymin": 4336100.0,
+   "xmax": 334900.0,
+   "ymax": 4342500.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_CONMGaps_D24 + CO_SanLuisJuanMiguel_2020 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/snowmass/osm_vectors.json.gz.b64",
+  "origin_lon": -106.9498,
+  "origin_lat": 39.1866,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-05; OSM building footprints (OSM API) 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": 17117920,
+  "note": "Village Express from the Snowmass Mall so play starts at the base; the automatic pick was Sheer Bliss (mid-mountain)."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 6.6 x 6.4 km covering the Snowmass ski area. DEM is a mosaic of the 2024 gap-fill survey and the 2020 survey.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (OSM API 2026-12-05, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR is the 2020 USGS survey (about 1.4 points per m\u00b2, sparser than the 2016 Summit County survey); the DEM is mostly the 2024 gap-fill survey, so a few trees or buildings may differ from 2020 to 2024."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 316600.0,
+   "ymin": 4324300.0,
+   "xmax": 346600.0,
+   "ymax": 4354300.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 8500,
+  "resource": "CO_SanLuisJuanMiguel_2_2020",
+  "source_name": "USGS 3DEP LiDAR CO_SanLuisJuanMiguel_2020 (collected 2020)",
+  "canopy_name": "LiDAR 2020 canopy height >= 2 m",
+  "lpc_dir": "data/raw/large/lidar/lpc/CO_CONMGaps_D24_snowmass",
+  "cap_note": "Jerry approved streaming the 2024 survey (49 full-density 1 km LPC tiles inside the ski-area boundary, 8.4 GB) on 2026-12-05: each tile is processed and deleted (scripts/stream_lpc.py); tiles.json + lpc_counts.json keep URL, size, point count and SHA-256."
+ },
+ "openskimap_id": "03b56bd47b26c384d82474a2fb4b3fbc3a0c4a31",
+ "lighting_cell_m": 3
+}

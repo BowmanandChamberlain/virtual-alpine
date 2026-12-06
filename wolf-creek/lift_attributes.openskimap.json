@@ -1,0 +1,46 @@
+{
+ "138622382": {
+  "occupancy": 4,
+  "source": "OSM way 138622382 via OpenSkiMap (aerialway tags)"
+ },
+ "685996699": {
+  "occupancy": 3,
+  "detachable": false,
+  "source": "OSM way 685996699 via OpenSkiMap (aerialway tags)"
+ },
+ "900528149": {
+  "occupancy": 4,
+  "source": "OSM way 900528149 via OpenSkiMap (aerialway tags)"
+ },
+ "258649229": {
+  "capacity_pph": 1200,
+  "occupancy": 2,
+  "detachable": false,
+  "source": "OSM way 258649229 via OpenSkiMap (aerialway tags)"
+ },
+ "1208418880": {
+  "occupancy": 4,
+  "source": "OSM way 1208418880 via OpenSkiMap (aerialway tags)"
+ },
+ "258650172": {
+  "capacity_pph": 1800,
+  "occupancy": 4,
+  "detachable": false,
+  "source": "OSM way 258650172 via OpenSkiMap (aerialway tags)"
+ },
+ "17096079": {
+  "capacity_pph": 500,
+  "source": "OSM way 17096079 via OpenSkiMap (aerialway tags)"
+ },
+ "138622384": {
+  "capacity_pph": 1800,
+  "occupancy": 3,
+  "detachable": false,
+  "source": "OSM way 138622384 via OpenSkiMap (aerialway tags)"
+ },
+ "17096076": {
+  "capacity_pph": 2400,
+  "occupancy": 4,
+  "source": "OSM way 17096076 via OpenSkiMap (aerialway tags)"
+ }
+}

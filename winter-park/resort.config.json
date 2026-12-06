@@ -1,0 +1,176 @@
+{
+  "id": "winter-park",
+  "name": "Winter Park Resort, Colorado (proof-of-concept area: Sunspot -> Village)",
+  "crs": {
+    "horizontal": "EPSG:26913",
+    "datum": "NAD83",
+    "projection": "UTM zone 13N",
+    "utm_zone": 13,
+    "units": "m"
+  },
+  "dem": {
+    "file": "data/processed/dem_1m_core.f32",
+    "width": 2674,
+    "height": 2674,
+    "vertical_datum": "NAVD88 (orthometric metres)",
+    "extent": {
+      "xmin": 432608.0,
+      "ymin": 4413442.0,
+      "xmax": 435282.0,
+      "ymax": 4416116.0
+    },
+    "source": "USGS 3DEP 1 m DEM, project CO_DRCOG_2020_B20 (lidar collected 2020, published 2022-02-10), tile USGS_1M_13_x43y442; native 1 m, no resampling"
+  },
+  "osm": {
+    "file": "data/raw/osm_winterpark_vectors.json.gz.b64",
+    "origin_lon": -105.79,
+    "origin_lat": 39.868
+  },
+  "surface_mask": {
+    "size": 2048
+  },
+  "featured": {
+    "run_osm_ids": [
+      107391940,
+      442937140,
+      442937141
+    ],
+    "lift_osm_id": 31145982
+  },
+  "approximations": {
+    "piste_width_m": 40,
+    "notes": [
+      "Piste width: OSM maps most runs as centre-lines; rendered/physics corridor uses an assumed 40 m width.",
+      "Forest: OSM forest polygons are real; individual tree positions, species, sizes are procedural.",
+      "Building heights: from OSM building:levels x 3.2 m when tagged, otherwise a default 8 m.",
+      "Lift towers: positions from OSM aerialway=pylon nodes where mapped; tower/cable geometry procedural.",
+      "Snow surface: groomed/ungroomed state inferred from piste presence, not live grooming reports.",
+      "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado)."
+    ],
+    "piste_corridor_m": 60
+  },
+  "sources": [
+    {
+      "name": "USGS 3D Elevation Program (3DEP)",
+      "license": "Public domain (U.S. Government work)",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    },
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "lift_attributes": {
+    "31145982": {
+      "duration_min": 5.1,
+      "capacity_pph": 3600,
+      "occupancy": 10,
+      "old_name": "Zephyr Express",
+      "source": "OSM way 31145982 tags (aerialway:duration, aerialway:capacity, aerialway:occupancy), retrieved 2026-12-02"
+    }
+  },
+  "far_dem": {
+    "file": "data/processed/dem_regional_160.f32",
+    "width": 160,
+    "height": 160,
+    "extent": {
+      "xmin": 418945.1238874885,
+      "ymin": 4399778.957820674,
+      "xmax": 448945.1238874885,
+      "ymax": 4429778.957820674
+    },
+    "source": "USGS 3DEP ImageServer exportImage 30x30 km centred on the resort tile, 160x160 (187.5 m cells), 1 m quantization, fetched 2026-12-02"
+  },
+  "dem_v01": {
+    "file": "data/processed/dem_240.f32",
+    "width": 240,
+    "height": 240,
+    "vertical_datum": "NAVD88 (orthometric metres, as served by USGS 3DEP)",
+    "extent": {
+      "xmin": 432608.6887054995,
+      "ymin": 4413442.522638686,
+      "xmax": 435281.55906947755,
+      "ymax": 4416115.393002664
+    },
+    "source": "USGS 3DEP 3DEPElevation ImageServer exportImage, bilinear resample to 240x240 (11.14 m cells), F32, fetched 2026-12-02"
+  },
+  "dem_1m": {
+    "file": "data/raw/large/USGS_1M_13_x43y442_CO_DRCOG_2020_B20.tif",
+    "sha256": "9fb481a722049f242d0b190dc7465167bfef2a829496151eaca74614d50d7587",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_DRCOG_2020_B20/TIFF/USGS_1M_13_x43y442_CO_DRCOG_2020_B20.tif",
+    "core_extent": {
+      "xmin": 432608.0,
+      "ymin": 4413442.0,
+      "xmax": 435282.0,
+      "ymax": 4416116.0
+    },
+    "quant_m": 0.01,
+    "mid_cell_m": 8,
+    "source": "USGS 3DEP 1 m DEM CO_DRCOG_2020_B20 x43y442 (2020 lidar)"
+  },
+  "loop": {
+    "note": "Connector route from Cranmer's mapped end to The Gondola base, found by network search + verified by physics simulation",
+    "osm_route_names": [
+      "Cranmer",
+      "Turnpike",
+      "To Village Way",
+      "Village Way",
+      "Lower Parkway",
+      "Larry Sale"
+    ]
+  },
+  "landmarks": {
+    "sunspot": {
+      "osm_node": 358617809,
+      "name": "The Lodge at Sunspot",
+      "osm_tags": {
+        "amenity": "restaurant",
+        "name": "Sunspot",
+        "contact:website": "https://www.winterparkresort.com/things-to-do/dining/the-lodge-at-sunspot"
+      },
+      "lon": -105.7760156,
+      "lat": 39.8748962,
+      "footprint_osm_way": 86143571
+    },
+    "gondola_top_station_building": {
+      "osm_way": 1484959047
+    }
+  },
+  "qa_viewpoints": {
+    "A": "first-person at Cranmer run_points[1] facing run_points[3]",
+    "B": "first-person at Cranmer run_points[14] facing run_points[16]",
+    "C": "first-person at The Gondola base",
+    "D": "aerial camera at Cranmer start"
+  },
+  "naip": {
+    "files": "data/raw/naip/",
+    "manifest": "data/raw/naip/manifest.json",
+    "image": "m_3910502_se_13_060_20191003",
+    "date": "2019-10-03",
+    "res_m": 0.6,
+    "bands": "RGB+NIR",
+    "source": "USDA NAIP via USGS NAIP ImageServer (imagery.nationalmap.gov)",
+    "licence": "public domain"
+  },
+  "openskimap": {
+    "files": "data/raw/openskimap/",
+    "manifest": "data/raw/openskimap/manifest.json",
+    "licence": "ODbL"
+  },
+  "far_dem_v03": {
+    "file": "data/raw/3dep_regional_20m.tif",
+    "cell_m": 20,
+    "build": "resorts/winter-park/build/far.hq",
+    "source": "USGS 3DEP ImageServer exportImage 20 m"
+  },
+  "lidar": {
+    "provider": "USGS 3DEP via AWS Open Data EPT (usgs-lidar-public, us-west-2)",
+    "resource": "CO_DRCOG_3_2020",
+    "state_prefixes": [
+      "CO"
+    ],
+    "margin_m": 30,
+    "cap_mb": 2000
+  }
+}

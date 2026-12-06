@@ -1,0 +1,146 @@
+{
+ "id": "steamboat",
+ "name": "Steamboat, Colorado (pilot: Mount Werner \u2014 Sunshine, Storm Peak, Morningside, Pioneer Ridge, Mahogany Ridge, Gondola Square)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/steamboat/dem_core.f32",
+  "width": 3550,
+  "height": 3150,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 346000.0,
+   "ymin": 4476700.0,
+   "xmax": 353100.0,
+   "ymax": 4483000.0
+  },
+  "source": "USGS 3DEP 1 m DEM: CO_CONMGaps_D24 (2024, west half) + CO_NorthwestCO_2020 (east half); block-averaged to 2 m"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x34y448_CO_CONMGaps_D24.tif",
+    "sha256": "9f8a0e9f98cab264e55f9daf404d1576b5013f89a892ec465290036c0da2bbd6",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x34y448_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x34y449_CO_CONMGaps_D24.tif",
+    "sha256": "33da23a3094c593d16bc25ac4b233bb5459ade28ea5b644edcc9c93fef82131c",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x34y449_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x35y448_CO_CONMGaps_D24.tif",
+    "sha256": "8d055f567ed74b065c1c4038178b7def7fa891d76e235a018b62e07375f8f8c2",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x35y448_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x35y449_CO_CONMGaps_D24.tif",
+    "sha256": "70491b366e10515e48e1912217d4de66121fc5c3a0b18254c6801681b7bcf383",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_CONMGaps_D24/TIFF/USGS_1M_13_x35y449_CO_CONMGaps_D24.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x34y448_CO_NorthwestCO_2020_D20.tif",
+    "sha256": "3eec9119706947d4a9611be45aac1d88819886fb76e61d2b4d0f2e8bda2ce820",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_NorthwestCO_2020_D20/TIFF/USGS_1M_13_x34y448_CO_NorthwestCO_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x34y449_CO_NorthwestCO_2020_D20.tif",
+    "sha256": "75114737e72b9a2a91970c4abbdba8395b6819ae0a49afa24bd436545bfdeac5",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_NorthwestCO_2020_D20/TIFF/USGS_1M_13_x34y449_CO_NorthwestCO_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x35y448_CO_NorthwestCO_2020_D20.tif",
+    "sha256": "7797bf77a520b1e2d62b6acc25e06a284bd9b90926c489a25977b9ebc81e8b9d",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_NorthwestCO_2020_D20/TIFF/USGS_1M_13_x35y448_CO_NorthwestCO_2020_D20.tif"
+   },
+   {
+    "file": "data/raw/large/dem/steamboat/USGS_1M_13_x35y449_CO_NorthwestCO_2020_D20.tif",
+    "sha256": "6110505f76d9065217628f6f655cef3dcf93e85ed5e6b39aacde4c9f1acb546a",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_NorthwestCO_2020_D20/TIFF/USGS_1M_13_x35y449_CO_NorthwestCO_2020_D20.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 346000.0,
+   "ymin": 4476700.0,
+   "xmax": 353100.0,
+   "ymax": 4483000.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_CONMGaps_D24 + CO_NorthwestCO_2020 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/steamboat/osm_vectors.json.gz.b64",
+  "origin_lon": -106.7743,
+  "origin_lat": 40.4557,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-05; OSM building footprints (OSM API) 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [
+   202360995
+  ],
+  "lift_osm_id": 17138113,
+  "note": "Steamboat Gondola from Gondola Square + Heavenly Daze, so play starts at the base; the automatic pick was Wild Blue Gondola II (mid-station)."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 7.1 x 6.3 km covering Mount Werner. DEM: 2024 gap-fill survey (west half) + 2020 Northwest Colorado survey (east half).",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (OSM API 2026-12-05, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR: the 2020 Northwest Colorado survey covers the east half; the west half (2024 survey) needs the full-density tiles (streamed later), so trees there are interim."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 334550.0,
+   "ymin": 4464850.0,
+   "xmax": 364550.0,
+   "ymax": 4494850.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 8800,
+  "resource": "CO_NWCO_2_2020",
+  "source_name": "USGS 3DEP LiDAR CO_NorthwestCO_2020 (collected 2020; east half of the area)",
+  "canopy_name": "LiDAR 2020 canopy height >= 2 m",
+  "lpc_dir": "data/raw/large/lidar/lpc/CO_CONMGaps_D24_steamboat",
+  "cap_note": "Jerry approved on 2026-12-05 streaming the 2024 survey for the west half (40 full-density LPC tiles, 7.8 GB) after Snowmass; tiles are merged into the 2020 east-half surface model and deleted after processing (scripts/stream_lpc.py)."
+ },
+ "openskimap_id": "5267096488ef4504f32f94de066e28cd88b7830e",
+ "lighting_cell_m": 3
+}

@@ -1,0 +1,109 @@
+{
+ "id": "arapahoe-basin",
+ "name": "Arapahoe Basin, Colorado (pilot: Front Side, Montezuma Bowl, The Beavers, Steep Gullies, East Wall)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/arapahoe-basin/dem_core.f32",
+  "width": 3600,
+  "height": 4400,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 423200.0,
+   "ymin": 4384600.0,
+   "xmax": 426800.0,
+   "ymax": 4389000.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_Central_Western_2016, tile x42y439 (shared with Keystone); native 1 m game core"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/keystone/USGS_one_meter_x42y439_CO_Central_Western_2016.tif",
+    "sha256": "66fb5e3a1ebadc70cd25245464186135cd1d60dd9ee3d7d26b780478e3fb5ab7",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_Central_Western_2016/TIFF/USGS_one_meter_x42y439_CO_Central_Western_2016.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 423200.0,
+   "ymin": 4384600.0,
+   "xmax": 426800.0,
+   "ymax": 4389000.0
+  },
+  "core_cell_m": 1,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_Central_Western_2016 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/arapahoe-basin/osm_vectors.json.gz.b64",
+  "origin_lon": -105.8739,
+  "origin_lat": 39.6277,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-05; OSM building footprints via Overpass 2026-12-05"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [
+   37353351
+  ],
+  "lift_osm_id": 37353338,
+  "note": "Black Mountain Express + High Noon (top of the lift back to the base) so play starts at the main base area; the automatic pick was Beavers, a mid-mountain lift."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is the native 1 m USGS DEM (as at Winter Park and Ajax): 3.6 x 4.4 km covering the whole ski-area boundary.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (Overpass export 2026-12-04, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR (2016) and the 1 m DEM are the same USGS survey; the trees reflect 2016 conditions."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 410000.0,
+   "ymin": 4371800.0,
+   "xmax": 440000.0,
+   "ymax": 4401800.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2000,
+  "resource": "USGS_LPC_CO_Central_Western_2016_LAS_2018",
+  "source_name": "USGS 3DEP LiDAR CO_Central_Western_2016 (collected 2016)",
+  "canopy_name": "LiDAR 2016 canopy height >= 2 m"
+ },
+ "openskimap_id": "1e281ff389476a82150ad7ef7be5f1ea48edd5e5",
+ "lighting_cell_m": 2
+}
