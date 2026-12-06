@@ -83,6 +83,12 @@
    "name": "Crested Butte",
    "lon": -106.9442,
    "lat": 38.8966
+  },
+  {
+   "id": "aspen-highlands",
+   "name": "Aspen Highlands",
+   "lon": -106.8621,
+   "lat": 39.1538
   }
  ],
  "position": "centre of each resort's detailed area",

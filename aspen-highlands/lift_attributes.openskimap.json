@@ -1,0 +1,31 @@
+{
+ "17117678": {
+  "duration_min": 8.0,
+  "occupancy": 4,
+  "source": "OSM way 17117678 via OpenSkiMap (aerialway tags)"
+ },
+ "151179408": {
+  "duration_min": 7.3,
+  "occupancy": 3,
+  "source": "OSM way 151179408 via OpenSkiMap (aerialway tags)"
+ },
+ "1212154522": {
+  "occupancy": 2,
+  "source": "OSM way 1212154522 via OpenSkiMap (aerialway tags)"
+ },
+ "17117676": {
+  "duration_min": 5.0,
+  "occupancy": 4,
+  "source": "OSM way 17117676 via OpenSkiMap (aerialway tags)"
+ },
+ "151179418": {
+  "duration_min": 8.5,
+  "occupancy": 3,
+  "source": "OSM way 151179418 via OpenSkiMap (aerialway tags)"
+ },
+ "17118210": {
+  "duration_min": 9.0,
+  "occupancy": 4,
+  "source": "OSM way 17118210 via OpenSkiMap (aerialway tags)"
+ }
+}

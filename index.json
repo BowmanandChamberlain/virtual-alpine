@@ -84,6 +84,12 @@
    "name": "Crested Butte",
    "state": "CO",
    "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
+  },
+  {
+   "id": "aspen-highlands",
+   "name": "Aspen Highlands",
+   "state": "CO",
+   "status": "pilot (2 m terrain; interim LiDAR trees on ~15 % of the area; OSM buildings)"
   }
  ]
 }
