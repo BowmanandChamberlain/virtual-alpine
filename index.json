@@ -78,6 +78,12 @@
    "name": "Telluride",
    "state": "CO",
    "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
+  },
+  {
+   "id": "crested-butte",
+   "name": "Crested Butte",
+   "state": "CO",
+   "status": "pilot (2 m terrain, LiDAR trees, OSM buildings with LiDAR heights)"
   }
  ]
 }

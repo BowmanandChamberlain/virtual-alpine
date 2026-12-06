@@ -1,0 +1,15 @@
+{
+ "w": 1200,
+ "h": 1200,
+ "cell": 10,
+ "quant": 0.05,
+ "base": 3341.0,
+ "checksum": -11349729641,
+ "extent_utm": {
+  "xmin": 325400.0,
+  "ymax": 4313100.0,
+  "xmax": 337400.0,
+  "ymin": 4301100.0
+ },
+ "source": "USGS 3DEP 3DEPElevation ImageServer exportImage, 10 m bilinear, centred on the core"
+}

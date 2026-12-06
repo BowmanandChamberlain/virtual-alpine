@@ -1,0 +1,112 @@
+{
+ "id": "crested-butte",
+ "name": "Crested Butte, Colorado (pilot: Mount Crested Butte base, Silver Queen, Paradise, North Face, East River)",
+ "state": "CO",
+ "crs": {
+  "horizontal": "EPSG:26913",
+  "datum": "NAD83",
+  "projection": "UTM zone 13N",
+  "utm_zone": 13,
+  "units": "m"
+ },
+ "dem": {
+  "file": "data/processed/crested-butte/dem_core.f32",
+  "width": 2900,
+  "height": 2600,
+  "vertical_datum": "NAVD88 (orthometric metres)",
+  "extent": {
+   "xmin": 328500.0,
+   "ymin": 4304500.0,
+   "xmax": 334300.0,
+   "ymax": 4309700.0
+  },
+  "source": "USGS 3DEP 1 m DEM, project CO_WestCentral_2019_A19, tiles x32y431, x33y431; block-averaged to 2 m"
+ },
+ "dem_1m": {
+  "files": [
+   {
+    "file": "data/raw/large/dem/crested-butte/USGS_1M_13_x32y431_CO_WestCentral_2019_A19.tif",
+    "sha256": "618db77c845f5794a7cb18effa36bbf7f8eb65ada3cf1dff9c1958c748fc22f2",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_WestCentral_2019_A19/TIFF/USGS_1M_13_x32y431_CO_WestCentral_2019_A19.tif"
+   },
+   {
+    "file": "data/raw/large/dem/crested-butte/USGS_1M_13_x33y431_CO_WestCentral_2019_A19.tif",
+    "sha256": "51236d8a728229a65688b4a4292612ef6b3a5e4fb497d0cee781d5a57a58b39a",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CO_WestCentral_2019_A19/TIFF/USGS_1M_13_x33y431_CO_WestCentral_2019_A19.tif"
+   }
+  ],
+  "core_extent": {
+   "xmin": 328500.0,
+   "ymin": 4304500.0,
+   "xmax": 334300.0,
+   "ymax": 4309700.0
+  },
+  "core_cell_m": 2,
+  "mid_cell_m": 10,
+  "mid_half_m": 6000.0,
+  "quant_m": 0.01,
+  "source": "USGS 3DEP 1 m DEM CO_WestCentral_2019_A19 (public domain)"
+ },
+ "osm": {
+  "file": "data/raw/crested-butte/osm_vectors.json.gz.b64",
+  "origin_lon": -106.9442,
+  "origin_lat": 38.8966,
+  "source": "OpenSkiMap exports (OpenStreetMap contributors, ODbL), retrieved 2026-12-06; OSM building footprints (OSM API) 2026-12-06"
+ },
+ "surface_mask": {
+  "size": 3072
+ },
+ "featured": {
+  "run_osm_ids": [],
+  "lift_osm_id": 17065569,
+  "note": "Silver Queen Express from the base area so play starts at the base."
+ },
+ "approximations": {
+  "piste_width_m": 40,
+  "piste_corridor_m": 60,
+  "notes": [
+   "Game core terrain is 2 m (block average of the native 1 m USGS DEM); 5.8 x 5.2 km covering the Crested Butte Mountain Resort ski area and Mount Crested Butte village.",
+   "Piste width: OSM centre-lines widened to the LiDAR clearing edges within a 60 m corridor.",
+   "Lift towers: OSM positions where mapped; tower/cable geometry modelled.",
+   "Buildings: OpenStreetMap footprints (OSM API 2026-12-06, ODbL); height = LiDAR-measured median surface height inside each footprint; roof shapes not yet fitted (modelled roofs).",
+   "Snow surface: groomed/ungroomed inferred from OpenSkiMap tags and difficulty, not live grooming reports.",
+   "Datum: OSM WGS84 coordinates treated as NAD83 (approx. 1 m offset in Colorado).",
+   "LiDAR and the 1 m DEM come from USGS surveys; see lidar.source_name for the survey and year."
+  ]
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "url": "https://www.usgs.gov/3d-elevation-program"
+  },
+  {
+   "name": "OpenStreetMap contributors via OpenSkiMap",
+   "license": "ODbL 1.0 (attribution + share-alike on derived databases)",
+   "url": "https://openskimap.org"
+  },
+  {
+   "name": "OpenStreetMap building footprints (Overpass API)",
+   "license": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright"
+  }
+ ],
+ "lift_attributes": {},
+ "far_dem": {
+  "extent": {
+   "xmin": 316400.0,
+   "ymin": 4292100.0,
+   "xmax": 346400.0,
+   "ymax": 4322100.0
+  }
+ },
+ "lidar": {
+  "margin_m": 30,
+  "cap_mb": 2000,
+  "resource": "CO_WestCentral_2019",
+  "source_name": "USGS 3DEP LiDAR CO_WestCentral_2019 (collected 2019)",
+  "canopy_name": "LiDAR 2019 canopy height >= 2 m"
+ },
+ "openskimap_id": "c7ba44969ddc615ea94968125fc96d9b584c388f",
+ "lighting_cell_m": 2
+}
