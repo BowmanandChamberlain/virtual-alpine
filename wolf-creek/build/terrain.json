@@ -1,0 +1,20 @@
+{
+ "w": 2250,
+ "h": 3250,
+ "cell": 2.0,
+ "quant": 0.01,
+ "base": 3274.0,
+ "checksum": -70676728556,
+ "extent_utm": {
+  "xmin": 340000.0,
+  "ymax": 4150000.0,
+  "xmax": 344500.0,
+  "ymin": 4143500.0
+ },
+ "crs": "EPSG:26913",
+ "vertical_datum": "NAVD88",
+ "source": "USGS 3DEP 1 m DEM CO_SanLuisJuanMiguel_2020_D20 (public domain); block-averaged from 1 m to 2 m",
+ "min": 2611.3002319335938,
+ "max": 3620.474609375,
+ "sha256_blob": "28e21a0f8b119704305941c6b92a3ece5bcfaa45f07b23bb7f0092695f252917"
+}
