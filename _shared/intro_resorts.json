@@ -59,6 +59,12 @@
    "name": "Eldora",
    "lon": -105.5864,
    "lat": 39.9331
+  },
+  {
+   "id": "steamboat",
+   "name": "Steamboat",
+   "lon": -106.7743,
+   "lat": 40.4557
   }
  ],
  "position": "centre of each resort's detailed area",
