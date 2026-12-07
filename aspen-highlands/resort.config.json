@@ -112,10 +112,12 @@
  },
  "lidar": {
   "margin_m": 30,
-  "cap_mb": 2000,
+  "cap_mb": 8200,
   "resource": "CO_SanLuisJuanMiguel_2_2020",
   "source_name": "USGS 3DEP LiDAR CO_SanLuisJuanMiguel_2020 (collected 2020; partial coverage, interim)",
-  "canopy_name": "LiDAR 2020 canopy height >= 2 m"
+  "canopy_name": "LiDAR 2020 canopy height >= 2 m",
+  "lpc_dir": "data/raw/large/lidar/lpc/CO_CONMGaps_D24_aspen-highlands",
+  "cap_note": "Jerry approved on 2026-12-07 streaming the 2024 survey (37 full-density LPC tiles, 7.9 GB; 5 hard-linked from the Ajax set) after Steamboat; tiles merge into the 2020 EPT state and are deleted after processing (scripts/stream_lpc.py)."
  },
  "openskimap_id": "0469463129ab65721499780f98a6394662564f32",
  "lighting_cell_m": 2
